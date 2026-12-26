@@ -69,12 +69,12 @@ const shouldRender = items.length >= minHeadings;
 			if (visible.size > 0) {
 				// Choose the heading nearest the top of the viewport (smallest top offset >= 0).
 				let best: { id: string; top: number } | null = null;
-				visible.forEach((id) => {
+				for (const id of visible) {
 					const el = document.getElementById(id);
-					if (!el) return;
+					if (!el) continue;
 					const top = el.getBoundingClientRect().top;
 					if (!best || top < best.top) best = { id, top };
-				});
+				}
 				activeId = best ? best.id : null;
 			} else {
 				// Nothing in view: find the last heading whose top is above the viewport.
