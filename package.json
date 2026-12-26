@@ -29,5 +29,9 @@
     "sharp": "^0.35.5",
     "shiki": "^4.6.0",
     "tailwindcss": "^4.3.4"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.12",
+    "typescript": "^6.0.3"
   }
 }

@@ -29,10 +29,11 @@ Posts are Markdown in `src/content/blog/`; filename = URL slug. Schema is enforc
 
 ## Deploy
 
-`.github/workflows/azure-static-web-apps-*.yml` deploys to **Azure Static Web Apps** on push/PR to `main`. CI runs `pnpm build` itself and passes `skip_app_build: true` (Oryx build skipped), uploading prebuilt `dist/`. So the GitHub Actions build, not Azure, is what must pass.
+`.github/workflows/azure-static-web-apps-*.yml` deploys to **Azure Static Web Apps** on push/PR to `main`. CI runs `pnpm astro check` and `pnpm build` itself and passes `skip_app_build: true` (Oryx build skipped), uploading prebuilt `dist/`. So the GitHub Actions build, not Azure, is what must pass.
 
 ## Gotchas
 
 - `astro.config.mjs` `site` is `https://intptrr.cc` — used by RSS (`/rss.xml`) and canonical URLs.
 - Site metadata (title, description, email, nav) lives in `src/consts.ts`.
 - `tsconfig.json` extends Astro's **strict** config.
+- `typescript` stays on 6.x: `@astrojs/check` 0.9 only supports TypeScript 5/6 (peer dependency), so don't take the TypeScript 7 major yet.
