@@ -31,6 +31,8 @@ Posts are Markdown in `src/content/blog/`; filename = URL slug. Schema is enforc
 
 `.github/workflows/azure-static-web-apps-*.yml` deploys to **Azure Static Web Apps** on push/PR to `main`. CI runs `pnpm astro check` and `pnpm build` itself and passes `skip_app_build: true` (Oryx build skipped), uploading prebuilt `dist/`. So the GitHub Actions build, not Azure, is what must pass.
 
+The same workflow approves and squash-merges Dependabot patch/minor PRs once the build job passes, then re-runs itself on `main` via `workflow_dispatch` to deploy. Merges made with `GITHUB_TOKEN` don't trigger `push`, so that dispatch is the only thing deploying them; keep it. This needs the repo setting "Allow GitHub Actions to create and approve pull requests".
+
 ## Gotchas
 
 - `astro.config.mjs` `site` is `https://intptrr.cc` — used by RSS (`/rss.xml`) and canonical URLs.
