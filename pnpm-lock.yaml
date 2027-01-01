@@ -15,8 +15,8 @@ importers:
         specifier: ^4.0.20
         version: 4.0.20
       '@fontsource/noto-serif-sc':
-        specifier: ^5.3.2
-        version: 5.3.2
+        specifier: ^6.0.1
+        version: 6.0.1
       '@tailwindcss/vite':
         specifier: ^4.3.5
         version: 4.3.5(vite@8.4.6(jiti@2.7.0)(yaml@2.9.1))
@@ -338,8 +338,8 @@ packages:
   '@emnapi/wasi-threads@2.2.0':
     resolution: {integrity: sha512-JP7OYH38Q7+pyTAe14raZHLQIK7BDKbdwji+Xi3pcd/6QkJYQH3SX4wu6EplGrGJWRepoNzedfm0G3B9Z4e9Rw==}
 
-  '@fontsource/noto-serif-sc@5.3.2':
-    resolution: {integrity: sha512-GuZLZldJB/EcFzseWfESEhXlEFzYAArysSylwrrzYSQHnNLSsiSrydyoLRo2FrBJq8VI/BaGZa8TyQzrxVkDwA==}
+  '@fontsource/noto-serif-sc@6.0.1':
+    resolution: {integrity: sha512-2KFXOPnI6fZhP4bJmp7zOerN4Drdl1vVD4NCIDjeVtVikgvQL7KPSzLaR/kYfREgMQj0bLthJxGqU6eX7QyTjQ==}
 
   '@iconify/types@2.0.0':
     resolution: {integrity: sha512-+wluvCrRhXrhyOmRDJ3q8mux9JkKy5SJ/v8ol2tu4FVjyYvtEzkc/3pK15ET6RKg4b4w4BmTk1+gsCUhf21Ykg==}
@@ -3102,7 +3102,7 @@ snapshots:
     dependencies:
       tslib: 2.9.1
 
-  '@fontsource/noto-serif-sc@5.3.2': {}
+  '@fontsource/noto-serif-sc@6.0.1': {}
 
   '@iconify/types@2.0.0': {}
 
